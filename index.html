@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101820">
+  <title>K24: Rise of Civilizations</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">K24</span><div><b>RISE OF CIVILIZATIONS</b><small>GLOBAL WORLD · ALPHA 0.1</small></div></div>
+      <div class="online"><i></i> LIVE</div>
+    </header>
+
+    <main>
+      <section id="loading" class="panel center">
+        <div class="pixel-loader"></div><h2>Завантаження світу</h2><p>Підключаємося до глобальної цивілізації…</p>
+      </section>
+
+      <section id="create-view" class="panel hidden">
+        <div class="eyebrow">НОВА ІСТОРІЯ ПОЧИНАЄТЬСЯ</div>
+        <h1>Створи свою<br><span>цивілізацію</span></h1>
+        <p class="muted">Обери назву держави та вільний регіон. Усі гравці розвиваються в одному світі.</p>
+        <label for="civ-name">Назва держави</label>
+        <input id="civ-name" maxlength="24" placeholder="Наприклад, Київська держава">
+        <label for="start-region">Стартовий регіон</label>
+        <select id="start-region"></select>
+        <button id="create-btn" class="primary">ЗАСНУВАТИ ДЕРЖАВУ</button>
+        <p id="create-error" class="error"></p>
+      </section>
+
+      <section id="game-view" class="hidden">
+        <section class="hero panel">
+          <div><div class="eyebrow">ВАША ЦИВІЛІЗАЦІЯ</div><h1 id="civ-title">—</h1><p id="civ-subtitle" class="muted">—</p></div>
+          <div class="era-tag">ЕПОХА I<br><b>ПЕРВІСНА ДОБА</b></div>
+        </section>
+
+        <section class="resource-grid">
+          <div class="resource panel"><span>🪙 ЗОЛОТО</span><b id="gold">0</b></div>
+          <div class="resource panel"><span>🌾 ЇЖА</span><b id="food">0</b></div>
+          <div class="resource panel"><span>👥 НАСЕЛЕННЯ</span><b id="population">0</b></div>
+          <div class="resource panel"><span>🗺️ РЕГІОНИ</span><b id="regions-count">0</b></div>
+        </section>
+
+        <section class="panel map-panel">
+          <div class="section-heading"><div><div class="eyebrow">ГЛОБАЛЬНА КАРТА</div><h2>Відомий світ</h2></div><span class="live-pill">● ОНЛАЙН</span></div>
+          <div id="map" class="region-map"></div>
+          <div class="legend"><span><i class="owned"></i> Ваші землі</span><span><i class="free"></i> Вільні</span><span><i class="other"></i> Чужі</span></div>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading"><div><div class="eyebrow">РОЗШИРЕННЯ</div><h2>Доступні регіони</h2></div></div>
+          <div id="region-list" class="region-list"></div>
+        </section>
+        <p id="status" class="status"></p>
+      </section>
+    </main>
+    <footer>K24 GAMES <span>·</span> BUILD YOUR EMPIRE. WRITE YOUR HISTORY.</footer>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

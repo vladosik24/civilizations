@@ -1,0 +1,10 @@
+{
+  "rules": {
+    ".read": "auth != null",
+    ".write": false,
+    "game": {
+      ".read": "auth != null",
+      ".write": false
+    }
+  }
+}
